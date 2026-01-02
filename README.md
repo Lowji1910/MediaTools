@@ -75,7 +75,7 @@
 
 ```bash
 # Nếu sử dụng Git
-git clone <repository-url>
+git clone https://github.com/Lowji1910/MediaTools
 cd ChinhAnh
 ```
 
