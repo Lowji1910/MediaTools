@@ -1,0 +1,32 @@
+# Python Backend Dependencies
+
+# FastAPI Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Image Processing - Core
+opencv-python==4.9.0.80
+Pillow==10.2.0
+numpy==1.26.3
+
+# AI - Background Removal
+rembg==2.0.52
+
+# AI - Object Detection (YOLOv8)
+ultralytics==8.1.0
+
+# AI - Inpainting (Object Removal)
+torch>=2.0.0
+torchvision>=0.15.0
+simple-lama-inpainting==0.1.0
+
+# Media Download
+yt-dlp
+
+# HTTP Requests
+httpx==0.26.0
+aiofiles==23.2.1
+
+# Utilities
+python-dotenv==1.0.0
